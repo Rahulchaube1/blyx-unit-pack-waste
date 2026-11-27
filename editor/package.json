@@ -1,0 +1,28 @@
+{
+  "name": "blyx-unit-pack-waste",
+  "displayName": "Unit Pack Waste for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/unit_pack_waste.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-unit-pack-waste.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

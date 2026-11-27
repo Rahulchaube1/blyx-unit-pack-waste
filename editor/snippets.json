@@ -1,0 +1,12 @@
+{
+  "unit_pack_waste": {
+    "prefix": "unit_pack_waste",
+    "body": "unit_pack_waste(${1:quantity}, ${2:case_size})",
+    "description": "Unit Pack Waste \u00b7 Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases."
+  },
+  "Import unit_pack_waste": {
+    "prefix": "use_unit_pack_waste",
+    "body": "use vendor::unit_pack_waste::unit_pack_waste;",
+    "description": "Import the installed Unit Pack Waste module"
+  }
+}
